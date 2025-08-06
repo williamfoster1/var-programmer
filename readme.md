@@ -1,19 +1,19 @@
-#Solution Description
+# Solution Description
 
-##Overview
+## Overview
 This is a Spring Boot application which supports two API requests. One to calculate trade level VaR and one to calculate portfolio level VaR. The main bean defined is a trade which
 has a list of historical returns (PnL values) which represent the historical profit and loss of the trade over a time period. A trade also has a weight which is required when evaluating the VaR of a portfolio of trades.
 The VaREngine implements the business logic of the application. It performs some basic validation of the request to check if the confidence level is valid, are returns provided and, for portfolio VaR, if the provided weights sum to one. For trade level VaR, it then calculates the VaR using the Apache Common Math libary. For portfolio VaR, an additional step of calculating the portfolio returns as the sum of the weighted trade returns before calculating the VaR in the same way.
 
-##Dependencies
+## Dependencies
 The application depends on the following libraries, frameworks and build tools:
 Java 21 (java 21.0.8), Maven 3.6.3, Spring Boot 3.5.4 (in Maven pom), Apache Commons Math 3.6.1 (in Maven pom)
 
-##Steps to run application
+## Steps to run application
 Open a Windows Command Prompt, cd to the root folder var-programmer, run following command - mvn clean package spring-boot:run
 This should start a simple Spring Boot application server
 
-##Steps to call APIs
+## Steps to call APIs
 
 Once the application is started run the following example commands from Windows command prompt
 
