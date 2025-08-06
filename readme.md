@@ -9,8 +9,16 @@ The VaREngine implements the business logic of the application. It performs some
 The application depends on the following libraries, frameworks and build tools:
 Java 21 (java 21.0.8), Maven 3.6.3, Spring Boot 3.5.4 (in Maven pom), Apache Commons Math 3.6.1 (in Maven pom)
 
+## Download application
+```
+git clone https://github.com/williamfoster1/var-programmer.git
+```
+
 ## Steps to run application
-Open a Windows Command Prompt, cd to the root folder var-programmer, run following command - mvn clean package spring-boot:run
+Open a Windows Command Prompt, cd to the root folder var-programmer, run following command
+```
+mvn clean package spring-boot:run
+```
 This should start a simple Spring Boot application server
 
 ## Steps to call APIs
