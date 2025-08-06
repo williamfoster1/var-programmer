@@ -18,9 +18,10 @@ This should start a simple Spring Boot application server
 Once the application is started run the following example commands from Windows command prompt
 
 To calculate trade VaR at confidence level of 90 for the provided trade profit and loss values (returns). This test request should return a value of 900.
-
+```
 curl -L "http://localhost:8080/calculateTradeVaR" -H "Content-Type: application/json" -d "{\"confidenceLevel\": 90,\"trades\":[{\"returns\": [-1000.0,100.0,-600.0,-800.0,-700.0,700.0,-300.0,-200.0,1000.0,-100.0,0.0,200.0,300.0,400.0,500.0,-500.0,600.0,800.0,-900.0,900.0,-400.0],\"weight\":0.2}]}"
-
+```
 To calculate portfolio level VaR at confidence level of 95 for the provided two trade profit and loss values (returns) and provided portfolio weights. . This test request should return a value of 1040.
-
+```
 curl -L "http://localhost:8080/calculatePortfolioVaR" -H "Content-Type: application/json" -d "{\"confidenceLevel\": 95,\"trades\":[{\"returns\": [-1000.0,100.0,-600.0,-800.0,-700.0,700.0,-300.0,-200.0,1000.0,-100.0,0.0,200.0,300.0,400.0,500.0,-500.0,600.0,800.0,-900.0,900.0,-400.0],\"weight\":0.2},{\"returns\": [-700.0,300.0,100.0,-1100.0,-300.0,500.0,300.0,300.0,1200.0,-900.0,-200.0,700.0,100.0,300.0,600.0,-200.0,300.0,400.0,-600.0,1200.0,-200.0],\"weight\":0.8}]}"
+```
